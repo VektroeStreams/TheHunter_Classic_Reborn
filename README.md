@@ -26,3 +26,7 @@ The proper way to play theHunter Classic
 >  **Save Data Safe:** Fresh installs and upgrades leave `server\Profile` (your progress, lodges & pre-shutdown EW captures) 100% untouched.
 
 -# Release: v1.0 | Multiplayer hosts & clients must run the matching v1.0 build signature.
+
+
+https://thehunterreborn.org 
+
